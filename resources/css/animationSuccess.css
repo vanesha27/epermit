@@ -1,0 +1,27 @@
+/* Animasi lingkaran */
+    .circle {
+        stroke-dasharray: 63; /* Keliling lingkaran */
+        stroke-dashoffset: 63; /* Mulai dari 0 */
+        animation: circle-animation 1s ease-out forwards;
+    }
+    
+    /* Animasi checklist */
+    .check {
+        stroke-dasharray: 16; /* Panjang path */
+        stroke-dashoffset: 16; /* Mulai dari 0 */
+        animation: check-animation 0.5s ease-out 1s forwards;
+    }
+    
+    /* Animasi lingkaran */
+    @keyframes circle-animation {
+        to {
+            stroke-dashoffset: 0;
+        }
+    }
+    
+    /* Animasi checklist */
+    @keyframes check-animation {
+        to {
+            stroke-dashoffset: 0;
+        }
+    }

@@ -1,0 +1,15 @@
+/* Animasi spinner */
+.hour-hand, .minute-hand {
+    transform-origin: center;
+    animation: spin-animation 5s linear infinite;
+}
+
+/* Animasi jarum jam berputar */
+@keyframes spin-animation {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}

@@ -1,0 +1,27 @@
+/* Animasi lingkaran */
+.circle {
+    stroke-dasharray: 63;
+    stroke-dashoffset: 63;
+    animation: circle-animation 1s ease-out forwards;
+}
+
+/* Animasi silang */
+.cross {
+    stroke-dasharray: 24; /* Panjang path */
+    stroke-dashoffset: 24; /* Mulai dari 0 */
+    animation: cross-animation 0.7s ease-out 0.5s forwards;
+}
+
+/* Animasi lingkaran */
+@keyframes circle-animation {
+    to {
+        stroke-dashoffset: 0;
+    }
+}
+
+/* Animasi silang */
+@keyframes cross-animation {
+    to {
+        stroke-dashoffset: 0;
+    }
+}

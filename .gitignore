@@ -1,0 +1,42 @@
+# Laravel Cache & Logs
+/storage/logs
+/storage/framework/*
+/bootstrap/cache
+
+# Dependency
+/vendor
+/node_modules
+
+# Laravel Environment Files
+.env
+.env.* # Jika ada file env tambahan seperti .env.production, .env.staging, dll.
+!.env.example # Tetap sertakan contoh .env
+
+# Public Folder yang Harus Dihindari
+/public/storage
+/public/hot
+/public/build
+
+# PHPUnit Cache
+/.phpunit.cache
+/.phpunit.result.cache
+
+# Editor/IDE Config
+/.vscode
+/.idea
+/.fleet
+/.zed
+
+# OS & Debugging Files
+.DS_Store
+Thumbs.db
+npm-debug.log
+yarn-error.log
+
+# Laravel Homestead (Jika Pakai)
+/Homestead.json
+/Homestead.yaml
+
+# PHPStorm & Composer
+.phpactor.json
+auth.json

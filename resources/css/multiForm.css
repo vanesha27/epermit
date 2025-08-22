@@ -1,0 +1,7 @@
+.form-step.hidden {
+    display: none;
+  }
+  
+  .form-step.active {
+    display: block;
+  }  

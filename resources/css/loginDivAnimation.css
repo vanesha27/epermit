@@ -1,0 +1,16 @@
+/* Tambahkan class animasi ke div yang ingin dianimasikan */
+.div-animasi {
+    animation: animasi-div-masuk 1s;
+}
+
+/* Definisikan animasi */
+@keyframes animasi-div-masuk {
+    0% {
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
